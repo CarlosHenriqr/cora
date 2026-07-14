@@ -1,0 +1,1 @@
+import{E as e,f as t}from"./index-Bgyy3OID.js";import{t as n}from"./SectorPage-D3ZdI0MY.js";var r=e();function i(){return(0,r.jsx)(n,{content:t})}export{i as component};

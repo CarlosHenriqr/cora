@@ -90,7 +90,7 @@ export function Footer() {
               </li>
               {FEATURES.phone && (
                 <li className="flex items-center gap-2.5">
-                  <Phone className="h-4 w-4 text-sea" strokeWidth={1.75} /> +55 (11) 4000-0000
+                  <Phone className="h-4 w-4 text-sea" strokeWidth={1.75} /> +55 (11) 4000-0000  
                 </li>
               )}
               <li className="flex items-center gap-2.5">

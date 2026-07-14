@@ -346,6 +346,34 @@ var Heart = createLucideIcon("heart", [["path", {
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var Instagram = createLucideIcon("instagram", [
+	["rect", {
+		width: "20",
+		height: "20",
+		x: "2",
+		y: "2",
+		rx: "5",
+		ry: "5",
+		key: "2e1cvw"
+	}],
+	["path", {
+		d: "M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z",
+		key: "9exkf1"
+	}],
+	["line", {
+		x1: "17.5",
+		x2: "17.51",
+		y1: "6.5",
+		y2: "6.5",
+		key: "r4j83e"
+	}]
+]);
+/**
+* @license lucide-react v0.575.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var LayoutGrid = createLucideIcon("layout-grid", [
 	["rect", {
 		width: "7",
@@ -708,4 +736,4 @@ var Zap = createLucideIcon("zap", [["path", {
 	key: "1xq2db"
 }]]);
 //#endregion
-export { ArrowLeft as A, ClipboardList as C, Award as D, Brain as E, CodeXml as M, ArrowUpRight as O, Compass as S, Check as T, Linkedin as _, Target as a, Heart as b, Send as c, Rocket as d, Plus as f, Mail as g, Menu as h, Users as i, TestTubeDiagonal as j, ArrowRight as k, Search as l, MessageCircle as m, X as n, Smartphone as o, Phone as p, Workflow as r, Shield as s, Zap as t, RotateCcw as u, LifeBuoy as v, ChevronDown as w, Eye as x, LayoutGrid as y };
+export { ArrowRight as A, Compass as C, Brain as D, Check as E, TestTubeDiagonal as M, CodeXml as N, Award as O, Eye as S, ChevronDown as T, Linkedin as _, Target as a, Instagram as b, Send as c, Rocket as d, Plus as f, Mail as g, Menu as h, Users as i, ArrowLeft as j, ArrowUpRight as k, Search as l, MessageCircle as m, X as n, Smartphone as o, Phone as p, Workflow as r, Shield as s, Zap as t, RotateCcw as u, LifeBuoy as v, ClipboardList as w, Heart as x, LayoutGrid as y };

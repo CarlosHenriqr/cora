@@ -4,11 +4,11 @@ import { LegalLayout, LegalSection } from "@/components/landing/LegalLayout";
 export const Route = createFileRoute("/termos-de-uso")({
   head: () => ({
     meta: [
-      { title: "Termos de Uso ? CORA SoluÁ?es Digitais" },
+      { title: "Termos de Uso ‚Äî CORA Solu√ß√µes Digitais" },
       {
         name: "description",
         content:
-          "Termos e condiÁ?es de uso do site e dos serviÁos oferecidos pela CORA SoluÁ?es Digitais.",
+          "Termos e condi√ß√µes de uso do site e dos servi√ßos oferecidos pela CORA Solu√ß√µes Digitais.",
       },
     ],
   }),
@@ -18,102 +18,102 @@ export const Route = createFileRoute("/termos-de-uso")({
 function TermosDeUsoPage() {
   return (
     <LegalLayout title="Termos de Uso" updatedAt="7 de julho de 2026">
-      <LegalSection title="1. AceitaÁ?o dos termos">
+      <LegalSection title="1. Aceita√ß√£o dos termos">
         <p>
-          Ao acessar e utilizar o site da CORA SoluÁ?es Digitais (&quot;Site&quot;), voc? declara ter lido,
-          compreendido e concordado com estes Termos de Uso. Caso n?o concorde com qualquer
-          disposiÁ?o, recomendamos que n?o utilize o Site ou nossos serviÁos.
+          Ao acessar e utilizar o site da CORA Solu√ß√µes Digitais (&quot;Site&quot;), voc√™ declara ter lido,
+          compreendido e concordado com estes Termos de Uso. Caso n√£o concorde com qualquer
+          disposi√ß√£o, recomendamos que n√£o utilize o Site ou nossos servi√ßos.
         </p>
       </LegalSection>
 
-      <LegalSection title="2. Sobre a CORA SoluÁ?es Digitais">
+      <LegalSection title="2. Sobre a CORA Solu√ß√µes Digitais">
         <p>
-          A CORA SoluÁ?es Digitais atua no desenvolvimento de software sob medida, automaÁ?es, aplicativos
-          e soluÁ?es digitais para empresas. O Site tem car·ter informativo e comercial, destinado
-          ? apresentaÁ?o de serviÁos e ao contato com potenciais clientes.
+          A CORA Solu√ß√µes Digitais atua no desenvolvimento de software sob medida, automa√ß√µes, aplicativos
+          e solu√ß√µes digitais para empresas. O Site tem car√°ter informativo e comercial, destinado
+          √† apresenta√ß√£o de servi√ßos e ao contato com potenciais clientes.
         </p>
       </LegalSection>
 
       <LegalSection title="3. Uso permitido">
-        <p>Voc? concorda em utilizar o Site de forma lÌcita e de boa-fÈ, abstendo-se de:</p>
+        <p>Voc√™ concorda em utilizar o Site de forma l√≠cita e de boa-f√©, abstendo-se de:</p>
         <ul className="list-disc space-y-2 pl-5">
-          <li>Violar leis aplic·veis ou direitos de terceiros;</li>
-          <li>Tentar acessar ·reas restritas, sistemas ou dados sem autorizaÁ?o;</li>
+          <li>Violar leis aplic√°veis ou direitos de terceiros;</li>
+          <li>Tentar acessar √°reas restritas, sistemas ou dados sem autoriza√ß√£o;</li>
           <li>
-            Introduzir vÌrus, malware ou qualquer cÛdigo que possa comprometer a integridade do
+            Introduzir v√≠rus, malware ou qualquer c√≥digo que possa comprometer a integridade do
             Site;
           </li>
-          <li>Reproduzir, distribuir ou modificar conte˙dos sem autorizaÁ?o prÈvia por escrito.</li>
+          <li>Reproduzir, distribuir ou modificar conte√∫dos sem autoriza√ß√£o pr√©via por escrito.</li>
         </ul>
       </LegalSection>
 
       <LegalSection title="4. Propriedade intelectual">
         <p>
-          Todo o conte˙do do Site ? incluindo textos, layout, marcas, logotipos, imagens, cÛdigo
-          e demais materiais ? È de propriedade da CORA SoluÁ?es Digitais ou de seus licenciadores, salvo
-          indicaÁ?o em contr·rio. Nenhuma licenÁa ou direito de uso È concedido alÈm do necess·rio
-          para navegaÁ?o pessoal e informativa.
+          Todo o conte√∫do do Site ‚Äî incluindo textos, layout, marcas, logotipos, imagens, c√≥digo
+          e demais materiais ‚Äî √© de propriedade da CORA Solu√ß√µes Digitais ou de seus licenciadores, salvo
+          indica√ß√£o em contr√°rio. Nenhuma licen√ßa ou direito de uso √© concedido al√©m do necess√°rio
+          para navega√ß√£o pessoal e informativa.
         </p>
       </LegalSection>
 
-      <LegalSection title="5. ServiÁos e contrataÁ?o">
+      <LegalSection title="5. Servi√ßos e contrata√ß√£o">
         <p>
-          As informaÁ?es publicadas no Site n?o constituem proposta vinculante. Projetos, prazos,
-          escopos e valores s?o definidos exclusivamente em propostas comerciais e contratos
-          especÌficos firmados entre as partes. A CORA SoluÁ?es Digitais reserva-se o direito de recusar
-          solicitaÁ?es que n?o estejam alinhadas ? sua capacidade operacional ou polÌtica comercial.
+          As informa√ß√µes publicadas no Site n√£o constituem proposta vinculante. Projetos, prazos,
+          escopos e valores s√£o definidos exclusivamente em propostas comerciais e contratos
+          espec√≠ficos firmados entre as partes. A CORA Solu√ß√µes Digitais reserva-se o direito de recusar
+          solicita√ß√µes que n√£o estejam alinhadas √† sua capacidade operacional ou pol√≠tica comercial.
         </p>
       </LegalSection>
 
-      <LegalSection title="6. LimitaÁ?o de responsabilidade">
+      <LegalSection title="6. Limita√ß√£o de responsabilidade">
         <p>
-          Empregamos esforÁos razo·veis para manter o Site disponÌvel e atualizado, porÈm n?o
-          garantimos aus?ncia de interrupÁ?es, erros ou imprecis?es. Na extens?o permitida pela lei,
-          a CORA SoluÁ?es Digitais n?o se responsabiliza por danos indiretos, lucros cessantes ou perdas
+          Empregamos esfor√ßos razo√°veis para manter o Site dispon√≠vel e atualizado, por√©m n√£o
+          garantimos aus√™ncia de interrup√ß√µes, erros ou imprecis√µes. Na extens√£o permitida pela lei,
+          a CORA Solu√ß√µes Digitais n√£o se responsabiliza por danos indiretos, lucros cessantes ou perdas
           decorrentes do uso ou da impossibilidade de uso do Site.
         </p>
       </LegalSection>
 
       <LegalSection title="7. Links externos">
         <p>
-          O Site pode conter links para sites de terceiros. N?o nos responsabilizamos pelo
-          conte˙do, polÌticas ou pr·ticas de sites externos. O acesso a esses links È por sua conta
+          O Site pode conter links para sites de terceiros. N√£o nos responsabilizamos pelo
+          conte√∫do, pol√≠ticas ou pr√°ticas de sites externos. O acesso a esses links √© por sua conta
           e risco.
         </p>
       </LegalSection>
 
       <LegalSection title="8. Privacidade">
         <p>
-          O tratamento de dados pessoais realizado por meio do Site È regido por nossa{" "}
+          O tratamento de dados pessoais realizado por meio do Site √© regido por nossa{" "}
           <Link
             to="/politica-de-privacidade"
             className="text-sea underline-offset-4 hover:underline"
           >
-            PolÌtica de Privacidade
+            Pol√≠tica de Privacidade
           </Link>
           , que integra estes Termos de Uso.
         </p>
       </LegalSection>
 
-      <LegalSection title="9. AlteraÁ?es">
+      <LegalSection title="9. Altera√ß√µes">
         <p>
-          Podemos modificar estes Termos de Uso a qualquer momento. As alteraÁ?es entram em vigor
-          apÛs a publicaÁ?o nesta p·gina, com indicaÁ?o da data de atualizaÁ?o. O uso continuado do
-          Site apÛs as mudanÁas implica aceitaÁ?o dos novos termos.
+          Podemos modificar estes Termos de Uso a qualquer momento. As altera√ß√µes entram em vigor
+          ap√≥s a publica√ß√£o nesta p√°gina, com indica√ß√£o da data de atualiza√ß√£o. O uso continuado do
+          Site ap√≥s as mudan√ßas implica aceita√ß√£o dos novos termos.
         </p>
       </LegalSection>
 
-      <LegalSection title="10. LegislaÁ?o aplic·vel">
+      <LegalSection title="10. Legisla√ß√£o aplic√°vel">
         <p>
-          Estes Termos de Uso s?o regidos pelas leis da Rep˙blica Federativa do Brasil. Fica eleito
-          o foro da comarca de domicÌlio da CORA SoluÁ?es Digitais, salvo disposiÁ?o legal em contr·rio,
-          para dirimir quaisquer controvÈrsias decorrentes destes termos.
+          Estes Termos de Uso s√£o regidos pelas leis da Rep√∫blica Federativa do Brasil. Fica eleito
+          o foro da comarca de domic√≠lio da CORA Solu√ß√µes Digitais, salvo disposi√ß√£o legal em contr√°rio,
+          para dirimir quaisquer controv√©rsias decorrentes destes termos.
         </p>
       </LegalSection>
 
       <LegalSection title="11. Contato">
         <p>
-          Para d˙vidas sobre estes Termos de Uso, entre em contato pelo e-mail{" "}
+          Para d√∫vidas sobre estes Termos de Uso, entre em contato pelo e-mail{" "}
           <a
             href="mailto:tech.cora.dev@gmail.com"
             className="text-sea underline-offset-4 hover:underline"
